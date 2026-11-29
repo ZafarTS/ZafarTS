@@ -1,13 +1,4 @@
-<h1 align="center">Hi 👋, I'm Zafar</h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=zafarts&label=Profile%20views&color=0e75b6&style=flat" alt="zafarts" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=zafarts" alt="zafarts" /></a> </p>
-
-- 🔭 I’m currently working on **A**
-
-- 👨‍💻 All of my projects are available at [https://zafarts.uz](https://zafarts.uz)
-
-- 📫 How to reach me **webdastur@gmail.com**
 
 - 📄 Know about my experiences [https://zafarts.uz](https://zafarts.uz)
 
